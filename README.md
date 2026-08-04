@@ -158,43 +158,33 @@ End-to-end ML system that scores and prioritizes sales leads for banking. Combin
 
 ---
 
-## Certifications
+## Achievements & Competitions
 
-- **Project Planning with AI**
-- - **Belajar Machine Learning untuk Pemula** - Dicoding
-  - - **Belajar Dasar Data Science** - Dicoding
-    - - **Pengenalan ke Logika Pemrograman (Programming Logic 101)** - Dicoding
-      - - **SEO with AI**
-       
-        - ---
+- **PIDI Digdaya x Hackathon 2026** - FinCrime AI (Team Lead) - *Bank Indonesia / OJK*
+- - **Asah ML Cohort by Dicoding** - 6-month production ML program (Capstone Team Leader)
+  - - Final Year Informatics @ Universitas Gunadarma
+    - - Building production-ready AI pipelines for the Indonesian financial ecosystem
+     
+      - ---
 
-        ## Achievements & Competitions
+      ## Vision
 
-        - **PIDI Digdaya x Hackathon 2026** - FinCrime AI (Team Lead) - *Bank Indonesia / OJK*
-        - - **Asah ML Cohort by Dicoding** - 6-month production ML program (Capstone Team Leader)
-          - - Final Year Informatics @ Universitas Gunadarma
-            - - Building production-ready AI pipelines for the Indonesian financial ecosystem
-             
-              - ---
+      > *"I don't just want to write code - I want to build companies, solve real problems, and become someone genuinely useful inside organizations that matter."*
+      > >
+      > >> Open to: **AI/ML Engineer**, **Fintech Developer**, **Blockchain Analytics**, **Prompt Engineer** roles & collaborations.
+      > >>
+      > >> ---
+      > >>
+      > >> ## Let's Connect
+      > >>
+      > >> <div align="center">
 
-              ## Vision
+      [![LinkedIn](https://img.shields.io/badge/LinkedIn-AndiArifAbdillah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andi-arif-abdillah-15279030a/)
+      [![GitHub](https://img.shields.io/badge/GitHub-AndiArifAbdillah-181717?style=for-the-badge&logo=github)](https://github.com/AndiArifAbdillah)
+      [![Kaggle](https://img.shields.io/badge/Kaggle-andiarifabdillah-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/andiarifabdillah)
 
-              > *"I don't just want to write code - I want to build companies, solve real problems, and become someone genuinely useful inside organizations that matter."*
-              > >
-              > >> Open to: **AI/ML Engineer**, **Fintech Developer**, **Blockchain Analytics**, **Prompt Engineer** roles & collaborations.
-              > >>
-              > >> ---
-              > >>
-              > >> ## Let's Connect
-              > >>
-              > >> <div align="center">
+      </div>
 
-              [![LinkedIn](https://img.shields.io/badge/LinkedIn-AndiArifAbdillah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andi-arif-abdillah-15279030a/)
-              [![GitHub](https://img.shields.io/badge/GitHub-AndiArifAbdillah-181717?style=for-the-badge&logo=github)](https://github.com/AndiArifAbdillah)
-              [![Kaggle](https://img.shields.io/badge/Kaggle-andiarifabdillah-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/andiarifabdillah)
-
-              </div>
-
-              <div align="center">
-              <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
-              </div>div>
+      <div align="center">
+      <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
+      </div>div>
