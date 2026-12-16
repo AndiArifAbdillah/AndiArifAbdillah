@@ -1,160 +1,65 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" alt="Andi Arif Abdillah - Machine Learning, LLM and RAG, Data" width="100%">
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Andi%20Arif%20Abdillah&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Junior%20AI%2FML%20Engineer%20%7C%20LLM%2FRAG%20%26%20Banking%20AI&descAlignY=55&descSize=16"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/andi-arif-abdillah-15279030a"><img src="https://img.shields.io/badge/LinkedIn-andi--arif--abdillah-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://andiarifabdillah.github.io"><img src="https://img.shields.io/badge/Portfolio-andiarifabdillah.github.io-7c3aed?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.kaggle.com/andiarifabdillah"><img src="https://img.shields.io/badge/Kaggle-andiarifabdillah-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+  <a href="mailto:andiarifabc@gmail.com"><img src="https://img.shields.io/badge/Email-andiarifabc%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=750&lines=Junior+AI%2FML+Engineer;LLM+%2B+RAG+%7C+Machine+Learning+for+Banking;From+model+to+deployment+(MLflow%2C+Docker%2C+Grafana);Open+to+Work)](https://git.io/typing-svg)
+Informatics graduate (S.Kom., Universitas Gunadarma, 2026, GPA 3.55/4.00), based in Bekasi. I work on machine learning, LLM/RAG and data analysis, mostly with banking data. Open to remote work and on-site roles in Jabodetabek.
 
-<br/>
+## Featured projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-AndiArifAbdillah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andi-arif-abdillah-15279030a/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-andiarifabdillah.github.io-A855F7?style=for-the-badge&logo=githubpages&logoColor=white)](https://andiarifabdillah.github.io)
-[![Kaggle](https://img.shields.io/badge/Kaggle-andiarifabdillah-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/andiarifabdillah)
-[![Profile Views](https://komarev.com/ghpvc/?username=AndiArifAbdillah&style=for-the-badge&color=A855F7)](https://github.com/AndiArifAbdillah)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AndiArifAbdillah/legal-rag-chatbot-llm">Legal RAG Chatbot</a></h3>
+      Q&amp;A over <b>1,949 pages</b> of Indonesian regulations. Qwen2.5-1.5B fine-tuned with QLoRA and GRPO, BM25 + FAISS retrieval, HyDE, cross-encoder reranker. Runs locally and cites article and page.
+      <br><br><code>LangChain</code> <code>QLoRA</code> <code>FAISS</code> <code>Ollama</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AndiArifAbdillah/predictive-analytics-credit-card-default">Credit Card Default</a></h3>
+      30,000 customers. Found a cleaning rule that would have deleted <b>65.7%</b> of rows. Threshold tuning cut expected loss by <b>51.8%</b>. ROC-AUC 0.7791.
+      <br><br><code>scikit-learn</code> <code>XGBoost</code> <code>SHAP</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AndiArifAbdillah/SMSML_Andi-Arif-Abdillah">Churn Model in Production</a></h3>
+      Telco churn model (ROC-AUC <b>0.8371</b>) served with Flask, tracked in MLflow, watched with 12 Prometheus metrics and Grafana alerts. CI builds the Docker image.
+      <br><br><code>MLflow</code> <code>Docker</code> <code>Prometheus</code> <code>Grafana</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AndiArifAbdillah/analisis-sentimen-brimo">BRImo Review Sentiment</a></h3>
+      About 36,000 Play Store reviews (22,668 unique). Found 1,100+ words listed as both positive and negative in the lexicon. Compared SVM, Random Forest and BiLSTM.
+      <br><br><code>NLP</code> <code>TensorFlow</code> <code>BiLSTM</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AndiArifAbdillah/hr-attrition-analysis-jaya-jaya-maju">HR Attrition Analysis</a></h3>
+      Why employees leave: EDA, a model with ROC-AUC <b>0.82</b>, and a 21-card Metabase dashboard for HR.
+      <br><br><code>Pandas</code> <code>Metabase</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AndiArifAbdillah/pos-jaga-siber">Pos Jaga Siber</a></h3>
+      Offline network monitor, Kartika Cyber Hackathon 2026 (team of 3). Device inventory, Isolation Forest anomaly flags, hash-chained tamper-evident log.
+      <br><br><code>Isolation Forest</code> <code>Ollama</code> <code>Networking</code>
+    </td>
+  </tr>
+</table>
 
-</div>
+Also: a DNS server in plain Python with UDP, threads, cache and domain blocking ([dns-server-lokal-uas](https://github.com/AndiArifAbdillah/dns-server-lokal-uas)). Team lead of FinCrime at PIDI Digdaya x Hackathon 2026 (Bank Indonesia x OJK), top 80 of 480 teams; that code is not public. Capstone team leader in the Asah Machine Learning Program by Dicoding.
 
----
+## Tools I use
 
-## About Me
-
-Informatics graduate (S.Kom., Universitas Gunadarma, 2026) who builds end-to-end machine learning, deep learning and LLM/RAG systems, from data and model to a deployed, monitored service. Most of my work targets banking and financial use cases.
-
-```python
-class AndiArifAbdillah:
-    def __init__(self):
-        self.name      = "Andi Arif Abdillah"
-        self.role      = "Junior AI/ML Engineer"
-        self.education = "S.Kom. Informatics, Universitas Gunadarma (2022-2026)"
-        self.location  = "Bekasi, Indonesia"
-        self.focus     = ["Machine Learning", "LLM & RAG", "MLOps", "Banking AI"]
-        self.status    = "Open to work"
-```
-
----
-
-## What I'm Looking For
-
-<div align="center">
-
-| Role | What I bring |
-|------|--------------|
-| AI/ML Engineer | Scikit-learn, XGBoost, SHAP, TensorFlow, PyTorch; credit risk, fraud and churn models |
-| LLM / GenAI Engineer | RAG (BM25 + FAISS, HyDE, reranking), QLoRA + GRPO fine-tuning, LangChain |
-| Applied / Forward Deployed AI Engineer | Turning a business problem into a working ML service: Flask/Django APIs, Docker, MLflow, Grafana |
-
-</div>
-
----
-
-## Experience
-
-**Team Lead, FinCrime** - PIDI Digdaya x Hackathon 2026 *(Bank Indonesia x OJK)* `Mar 2026 - Sep 2026`
-Led a 4-person team building a financial crime intelligence system with three ML pipelines: credit risk scoring (XGBoost + SHAP), fraud detection (Isolation Forest + Autoencoder) and crypto AML tracing (GraphSAGE + PyTorch Geometric). Containerized with Docker and monitored in Grafana. **Advanced to the Capstone stage (top 80 of 480 teams).**
-
-**Capstone Team Leader** - Asah Machine Learning Program led by Dicoding `Aug 2025 - Jan 2026`
-Led a team building a **Predictive Lead Scoring Portal** for bank deposit sales (ML model, backend API, React), while completing a 6-month program covering ML systems, deep learning and MLOps.
-
----
-
-## Featured Projects
-
-### [Legal RAG Assistant (Fine-tuned SLM + RAG)](https://github.com/AndiArifAbdillah/legal-rag-chatbot-llm)
-Fine-tuned Qwen2.5-1.5B with QLoRA + GRPO and connected it to a hybrid RAG pipeline (BM25 + FAISS, parent-child chunking, HyDE, cross-encoder reranker) over 1,949 pages of Indonesian regulations, so answers cite the exact article and page. Runs fully local.
-`LLM` `RAG` `QLoRA` `GRPO` `FAISS` `LangChain`
-
-### [Telco Churn: End-to-End ML Service](https://github.com/AndiArifAbdillah/SMSML_Andi-Arif-Abdillah)
-Churn model served with Flask, tracked in MLflow, monitored with 12 Prometheus metrics and Grafana alerting, with Docker CI. All criteria rated Advanced (5 stars).
-`MLOps` `MLflow` `Docker` `Prometheus` `Grafana`
-
-### [Credit Card Default Risk Prediction](https://github.com/AndiArifAbdillah/predictive-analytics-credit-card-default)
-30,000 customers. Caught a cleaning rule that would have deleted 65.7% of rows, engineered payment-behaviour features (ROC-AUC 0.7791) and tuned the decision threshold to cut expected losses by 51.8%.
-`Credit Risk` `Gradient Boosting` `Threshold Tuning`
-
-### [Mobile Banking Review Sentiment (BRImo)](https://github.com/AndiArifAbdillah/analisis-sentimen-brimo)
-About 36,000 Play Store reviews; benchmarked SVM, Random Forest and BiLSTM.
-`NLP` `BiLSTM` `Sentiment Analysis`
-
-### FinCrime: Financial Crime Intelligence System
-*PIDI Digdaya x Hackathon 2026, top 80 of 480 teams (team code is not public)*
-
-| Module | Tech | Purpose |
-|--------|------|---------|
-| Credit Scoring | XGBoost + SHAP | Explainable risk assessment |
-| Fraud Detection | Isolation Forest + Autoencoder | Anomaly detection |
-| Crypto AML Tracing | GraphSAGE + PyTorch Geometric | Transaction graph analysis |
-| Monitoring | Docker + Grafana | Observability |
-
-### Predictive Lead Scoring Portal
-*Asah Dicoding Capstone, banking sales (team project)*
-Scores and prioritizes bank deposit sales leads: ML model, backend API and React frontend.
-`Machine Learning` `React` `Backend API`
-
----
-
-## Tech Stack
-
-<div align="center">
-
-**Languages & Frameworks**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-
-**AI / ML / LLM**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logo=xgboost&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-**MLOps & Tools**
-
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
----
-
-## Achievements & Certifications
-
-- **PIDI Digdaya x Hackathon 2026** (Bank Indonesia x OJK): Team Lead, FinCrime, advanced to the Capstone stage (top 80 of 480 teams)
-- **Asah Machine Learning Program by Dicoding**: Capstone Team Leader, 6-month program
-- **DIGDAYA Essential & Practitioner Phases** (LPPI, 2026)
-- **Dicoding (2026)**: Applied Machine Learning, Building Machine Learning Systems, LLM-based Generative AI Development, Applied Data Science
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=AndiArifAbdillah&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=A855F7&title_color=A855F7&icon_color=A855F7"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndiArifAbdillah&layout=compact&langs_count=8&theme=tokyonight&border_color=A855F7&title_color=A855F7"/>
-
-</div>
-
----
-
-## Let's Connect
-
-<div align="center">
-
-Open to **Junior AI/ML Engineer**, **LLM / GenAI Engineer** and **Applied AI Engineer** roles.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-AndiArifAbdillah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andi-arif-abdillah-15279030a/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-andiarifabdillah-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/andiarifabdillah)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
-
-</div>
+| Area | Tools |
+|---|---|
+| Language & data | Python, Pandas, NumPy, SQL (learning) |
+| Machine learning | scikit-learn, XGBoost, TensorFlow, PyTorch |
+| LLM & RAG | LangChain, FAISS, ChromaDB, Ollama, QLoRA |
+| MLOps & monitoring | MLflow, Docker, GitHub Actions, Prometheus, Grafana |
+| Apps & dashboards | Flask, Django, Streamlit, Metabase |
